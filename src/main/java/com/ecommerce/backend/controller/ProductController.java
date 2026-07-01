@@ -6,6 +6,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
+@CrossOrigin(origins = "*")
 
 // @RestController tells Spring: "This is a Waiter. Listen for internet requests and return JSON."
 @RestController
