@@ -1,5 +1,6 @@
 package com.ecommerce.backend.entity;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
@@ -19,6 +20,8 @@ public class Product {
     private String description;
     private BigDecimal price; // BigDecimal is highly accurate for handling money
     private Integer stockQuantity;
+    @Column(length = 1000)
+    private String imageUrl;
 
     // --- Getters and Setters ---
     // (In a real enterprise app we would use a tool called Lombok to auto-generate these, 
@@ -63,4 +66,6 @@ public class Product {
     public void setStockQuantity(Integer stockQuantity) {
         this.stockQuantity = stockQuantity;
     }
+    public String getImageUrl() { return imageUrl; }
+    public void setImageUrl(String imageUrl) { this.imageUrl = imageUrl; }
 }
